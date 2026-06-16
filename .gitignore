@@ -1,0 +1,33 @@
+# Java / Maven
+backend/target/
+backend/*.log
+backend/build.log
+backend/server-error.log
+backend/server.log
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/package-lock.json
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Backup files
+backup/
+
+# Logs
+*.log
+
+# Environment / Secrets
+.env
+*.env.local

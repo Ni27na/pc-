@@ -1,0 +1,41 @@
+// 主题色
+$primary-color: #FF6B6B;       // 支出色/主色
+$income-color: #4ECB73;        // 收入色
+$bg-color: #F5F5F5;            // 背景色
+$card-bg: #FFFFFF;             // 卡片背景
+$text-color: #333333;          // 主文字
+$text-secondary: #999999;      // 次要文字
+$border-color: #EEEEEE;        // 边框色
+
+// 圆角
+$radius-sm: 12rpx;
+$radius-md: 20rpx;
+$radius-lg: 32rpx;
+
+// 阴影
+$shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.06);
+
+// 间距
+$spacing-xs: 8rpx;
+$spacing-sm: 16rpx;
+$spacing-md: 24rpx;
+$spacing-lg: 32rpx;
+$spacing-xl: 48rpx;
+
+// 字号
+$font-xs: 22rpx;
+$font-sm: 24rpx;
+$font-md: 28rpx;
+$font-lg: 32rpx;
+$font-xl: 36rpx;
+$font-xxl: 44rpx;
+
+// 安全区域
+$safe-area-bottom: env(safe-area-inset-bottom);
+$status-bar-height: var(--status-bar-height, 20px);
+
+// TabBar高度
+$tabbar-height: 100rpx;
+
+// 图表颜色
+$chart-colors: (#FF6B6B, #FFB347, #4ECB73, #45B7D1, #96CEB4, #FFEAA7, #DDA0DD, #98D8C8, #F7DC6F, #BB8FCE);
